@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Registration</title>
+<style>
+body { font-family: Arial; background: #f4f4f4; padding: 20px; }
+form { max-width: 400px; margin: auto; background: white; padding: 20px; borderradius: 5px; }
+input, select, textarea { width: 100%; padding: 8px; margin: 5px 0; }
+button { padding: 8px 15px; margin: 5px; }
+</style>
+</head>
+<body>
+
+<form onsubmit="alert('Registration Successful!'); return true;">
+ <h2>Event Registration</h2>
+
+ <input type="text" placeholder="Full Name" required minlength="3">
+ <input type="email" placeholder="Email" required>
+ <input type="tel" placeholder="Phone" pattern="[0-9]{10}" required>
+
+ <div>
+ <input type="radio" name="gender" required> Male
+ <input type="radio" name="gender"> Female
+ </div>
+
+ <select required>
+ <option value="">Select Event</option>
+ <option>Workshop</option>
+ <option>Seminar</option>
+ </select>
+
+ <textarea placeholder="Address" required></textarea>
+
+ <button type="reset">Reset</button>
+ <button type="submit">Submit</button>
+</form>
+</body>
+</html>
